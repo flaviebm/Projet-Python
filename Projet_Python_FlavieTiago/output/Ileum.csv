@@ -1,0 +1,9 @@
+experiment_ID;mouse_ID;treatment;mouse_strain;timepoint;experimental_day;mouse_age_days;mouse_sex;sample_site;counts_live_bacteria_per_wet_g;frequency_live_bacteria_%
+AG6-222;ID-017;Antibiotic;NOD;treatment_end;0;21;male;Ileum;6.64E+05;0.56
+AG6-222;ID-018;Antibiotic;NOD;treatment_end;0;21;male;Ileum;4.98E+05;0.61
+AG6-222;ID-022;Antibiotic;NOD;treatment_end;0;21;female;Ileum;1.34E+06;2.22
+AG6-222;ID-024;Antibiotic;NOD;treatment_end;0;21;female;Ileum;6.79E+07;12.4
+AG6-222;ID-027;Placebo;NOD;treatment_end;0;21;male;Ileum;1.01E+10;37.7
+AG6-222;ID-028;Placebo;NOD;treatment_end;0;21;male;Ileum;2.04E+08;16.5
+AG6-222;ID-029;Placebo;NOD;treatment_end;0;21;female;Ileum;3.29E+06;8.36
+AG6-222;ID-031;Placebo;NOD;treatment_end;0;21;female;Ileum;1.56E+08;17.4
